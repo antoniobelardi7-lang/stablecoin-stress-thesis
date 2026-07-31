@@ -1,0 +1,25 @@
+model,series,lag,LB_stat,p_value,no_autocorr_5pct
+GARCH11,std. residuals,7,3.12,0.8733,yes
+GARCH11,std. residuals,14,14.01,0.4489,yes
+GARCH11,std. residuals,21,19.0,0.5853,yes
+GARCH11,squared std. residuals,7,13.97,0.0517,yes
+GARCH11,squared std. residuals,14,22.77,0.0642,yes
+GARCH11,squared std. residuals,21,34.81,0.0297,no
+GJR-GARCH,std. residuals,7,3.45,0.84,yes
+GJR-GARCH,std. residuals,14,14.07,0.4443,yes
+GJR-GARCH,std. residuals,21,18.94,0.5888,yes
+GJR-GARCH,squared std. residuals,7,12.7,0.0797,yes
+GJR-GARCH,squared std. residuals,14,21.16,0.0977,yes
+GJR-GARCH,squared std. residuals,21,32.53,0.0517,yes
+EGARCH,std. residuals,7,3.66,0.8184,yes
+EGARCH,std. residuals,14,13.83,0.4628,yes
+EGARCH,std. residuals,21,18.31,0.6295,yes
+EGARCH,squared std. residuals,7,21.1,0.0036,no
+EGARCH,squared std. residuals,14,31.87,0.0042,no
+EGARCH,squared std. residuals,21,44.13,0.0022,no
+GARCH-X (own MLE),std. residuals,7,2.93,0.8912,yes
+GARCH-X (own MLE),std. residuals,14,14.06,0.4454,yes
+GARCH-X (own MLE),std. residuals,21,19.29,0.5667,yes
+GARCH-X (own MLE),squared std. residuals,7,9.68,0.2075,yes
+GARCH-X (own MLE),squared std. residuals,14,18.98,0.1655,yes
+GARCH-X (own MLE),squared std. residuals,21,31.47,0.0661,yes

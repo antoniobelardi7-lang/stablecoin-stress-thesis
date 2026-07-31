@@ -1,0 +1,11 @@
+feature_1,feature_2,corr
+btc_ret_lag1,eth_ret_lag1,0.814
+usdc_volume_z,btc_volume_z,0.811
+usdc_volume_z,ssi,0.711
+btc_vol_7d,btc_vol_30d,0.691
+usdt_dev_vol7,usdc_dev_vol7,0.676
+eth_ret_lag1,sol_ret_lag1,0.664
+ssi,btc_volume_z,0.644
+usdc_dev_signed,usdc_dev_abs,-0.636
+eth_ret_lag1,xrp_ret_lag1,0.604
+usdc_dev_vol7,ssi,0.603

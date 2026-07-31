@@ -1,0 +1,3 @@
+stablecoin,mean_absdev_bp,median_absdev_bp,p95_bp,p99_bp,max_bp,pct_days_gt25bp,pct_days_gt50bp,pct_days_gt100bp,min_price,max_price
+USDT,5.33,3.26,15.53,30.85,202.1,1.62,0.33,0.19,0.9959,1.0202
+USDC,2.55,1.13,8.16,25.83,285.0,1.05,0.29,0.1,0.9715,1.0105

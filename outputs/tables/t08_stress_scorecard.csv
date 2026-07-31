@@ -1,0 +1,10 @@
+variable,OLS_coef,OLS_pvalue,in_Lasso,Logit_coef,Logit_pvalue,in_LassoLogit,perm_rank_taskA,perm_rank_taskC,n_features_total
+ssi,-0.2157,0.7541,no,-0.2354,0.4732,no,14,6,32
+usdt_dev_signed,0.0248,0.0682,no,0.0046,0.9619,yes,11,25,32
+usdt_dev_abs,0.0286,0.2687,no,0.0663,0.6071,yes,30,26,32
+usdc_dev_signed,-0.0399,0.0277,no,-0.0677,0.6585,no,8,8,32
+usdc_dev_abs,-0.0084,0.7915,no,-0.0527,0.8287,no,28,20,32
+usdt_dev_vol7,0.0001,0.9978,no,0.4012,0.0039,yes,25,1,32
+usdc_dev_vol7,0.0045,0.8426,no,-0.4487,0.1183,yes,15,13,32
+usdc_volume_z,0.0726,0.6964,no,0.1019,0.602,yes,27,7,32
+depeg_dummy,-3.2541,0.5456,no,0.1796,0.2422,no,20,12,32

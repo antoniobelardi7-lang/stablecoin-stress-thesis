@@ -1,0 +1,9 @@
+model,MSE,MAE,QLIKE,hyperparams
+bench_roll30,2600.1375,25.0209,3.3756,
+bench_const,2443.314,19.7125,2.5885,
+GARCH11,2509.1975,25.76,2.713,persistence=1.000
+GJR-GARCH,2498.7628,26.4231,2.6322,persistence=0.993
+EGARCH,2465.4763,23.5293,2.6167,persistence=1.123
+GARCH-X_ssi,2467.9328,24.5997,2.6202,"pi=0.1528, LR p=0.335"
+RandomForest,2262.1931,20.2788,2.0613,"{'max_features': 'sqrt', 'min_samples_leaf': 50}"
+XGBoost,2168.5852,19.377,2.0462,"{'learning_rate': 0.01, 'max_depth': 2, 'n_estimators': 200}"

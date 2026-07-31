@@ -1,0 +1,6 @@
+horizon_days,corr_SSI_absret,mean_absret_top_decile_SSI_pct,mean_absret_bottom_decile_SSI_pct,ratio_top_over_bottom
+1,0.093,2.45,1.94,1.27
+2,0.032,2.33,2.38,0.98
+3,0.003,2.1,2.19,0.96
+4,0.015,2.13,2.19,0.97
+5,0.011,2.35,2.41,0.98

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# editors
+.vscode/
+.idea/
+
+# scratch
+*.bak
+*.tmp

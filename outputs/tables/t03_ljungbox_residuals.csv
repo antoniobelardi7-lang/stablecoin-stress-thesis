@@ -1,0 +1,7 @@
+model,lag,LB_stat,p_value,no_autocorr_5pct
+OLS residuals,7,0.68,0.9985,yes
+OLS residuals,14,14.29,0.4282,yes
+OLS residuals,21,22.89,0.3499,yes
+ARIMAX residuals,7,4.09,0.665,yes
+ARIMAX residuals,14,19.96,0.0961,yes
+ARIMAX residuals,21,25.6,0.1796,yes

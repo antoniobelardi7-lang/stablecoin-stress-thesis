@@ -1,0 +1,7 @@
+series,ADF_stat,pvalue,stationary_5pct
+BTC log return,-47.408,0.0,yes
+BTC log price,-2.285,0.1767,no
+USDT dev (bp),-5.056,0.0,yes
+USDC dev (bp),-7.572,0.0,yes
+SSI,-8.836,0.0,yes
+VIX level,-5.298,0.0,yes

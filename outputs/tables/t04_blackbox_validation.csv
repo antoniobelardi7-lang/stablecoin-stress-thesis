@@ -1,0 +1,7 @@
+model,MSE,RMSE,MAE,R2_zero,R2_mean,DirAcc,hyperparams
+Tree,17.5312,4.187,2.6605,0.0563,0.062,0.4643,"{'max_depth': 2, 'min_samples_leaf': 100}"
+Bagging,18.633,4.3166,2.7147,-0.003,0.0031,0.5,"trees=400, {'min_samples_leaf': 20}"
+RandomForest,18.9098,4.3485,2.7572,-0.0179,-0.0117,0.5714,"trees=400, {'max_features': 'sqrt', 'min_samples_leaf': 50}"
+XGBoost,18.0028,4.243,2.6987,0.0309,0.0368,0.5357,"{'learning_rate': 0.01, 'max_depth': 2, 'n_estimators': 200}"
+SVR,18.8825,4.3454,2.7713,-0.0164,-0.0103,0.3929,"{'m__C': 0.1, 'm__epsilon': 0.5}"
+MLP,18.5217,4.3037,2.735,0.003,0.009,0.5357,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (64, 32)}"
